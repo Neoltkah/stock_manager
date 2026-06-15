@@ -1,0 +1,1 @@
+# Drosophila Stock Manager Releases\n\nThis repository is used as the update source for Drosophila Stock Manager release ZIP files.\n\nNormal users should install/update through the Stock Manager setup helper or Start Menu shortcut.\n
